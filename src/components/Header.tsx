@@ -1,6 +1,5 @@
 import { Link } from '@tanstack/react-router'
 import ThemeToggle from './ThemeToggle'
-import { Image } from 'lucide-react'
 
 export default function Header() {
   return (
@@ -11,7 +10,7 @@ export default function Header() {
           className=" px-3 py-1.5 inline-flex items-center gap-2 rounded-full text-sm text-(--sea-ink) no-underline shadow-[0_8px_24px_rgba(30,90,72,0.08)] sm:px-4 sm:py-2 transition hover:-translate-y-0.5"
         >
           <img
-            src="public/M@iconTransparent.png"
+            src="/M@iconTransparent.png"
             className="size-10 object-cover bg-emerald-300 rounded-3xl"
           />
           <div>
