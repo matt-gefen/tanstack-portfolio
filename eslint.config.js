@@ -20,6 +20,7 @@ export default [
       'prettier.config.js',
       '.output',
       'src/components/motion-primitives',
+      'src/components/kokonutui',
     ],
   },
 ]
