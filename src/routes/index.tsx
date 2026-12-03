@@ -31,7 +31,7 @@ function App() {
                 copiedLabel="Copied to clipboard"
                 idleLabel="hello@mattgefen.com"
                 size="lg"
-                className="flex-row-reverse rounded-full"
+                className="flex-row rounded-full"
               />
             </StaggerChild>
           </div>
