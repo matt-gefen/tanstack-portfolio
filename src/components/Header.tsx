@@ -22,7 +22,7 @@ export default function Header() {
         </Link>
 
         <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
-          <div className="order-3 flex w-full flex-wrap items-center gap-x-4 gap-y-1 pb-1 text-sm font-semibold sm:order-0 sm:w-auto sm:flex-nowrap sm:pb-0">
+          <div className="flex w-full flex-wrap items-center gap-x-4 gap-y-1 pb-1 text-sm font-semibold sm:w-auto sm:flex-nowrap sm:pb-0">
             <Link
               to="/about"
               className="nav-link"

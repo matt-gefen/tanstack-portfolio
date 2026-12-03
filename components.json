@@ -11,7 +11,7 @@
     "prefix": ""
   },
   "registries": {
-    "@kokonutui": "https://kokonutui.com/r/{name}.json"
+    "@": "https://kokonutui.com/r/{name}.json"
   },
   "aliases": {
     "components": "#/components",
