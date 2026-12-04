@@ -38,7 +38,12 @@ function App() {
         </div>
         <div className="mt-10">
           <StaggerChild y={22}>
-            <Section id={'about'} header={'About Me'} link="/about">
+            <Section
+              id={'about'}
+              header={'About Me'}
+              link="/about"
+              linkText="My Experience"
+            >
               <div className="flex flex-col gap-2">
                 <p>
                   My goal as an engineer is to create products that empower
@@ -54,12 +59,24 @@ function App() {
             </Section>
           </StaggerChild>
           <StaggerChild y={22}>
-            <Section id={'projects'} header={"What I've Built"} link="/about">
+            <Section
+              id={'projects'}
+              header={"What I've Built"}
+              link="/projects"
+              linkText="More Projects"
+              subheading="Projects I have worked on"
+            >
               Content
             </Section>
           </StaggerChild>
           <StaggerChild y={22}>
-            <Section id={'contact'} header={'Get In Touch'} link="/about">
+            <Section
+              id={'contact'}
+              header={'Get In Touch'}
+              link="/contact"
+              linkText="Contact Me"
+              subheading="Currently available for projects"
+            >
               Content
             </Section>
           </StaggerChild>
