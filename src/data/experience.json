@@ -48,7 +48,7 @@
       "subtitle": "Year Up",
       "link": "https://www.yearup.org/",
       "time": "2018 - 2020",
-      "description": "Automated the reporting of key sales metrics for internal leadership and board members using SQL and Python. I also developed standardized analytics tools in Tableau, providing corporate engagement specialists with accessible, real-time insights into demand KPIs.",
+      "description": "As an analyst, I automated the reporting of key sales metrics for internal leadership and board members using SQL and Python. I also developed standardized analytics tools in Tableau, providing corporate engagement specialists with accessible, real-time insights into demand KPIs.",
       "skills": ["SQL", "dbt", "Snowflake", "Tableau"]
     },
     {
@@ -57,7 +57,7 @@
       "subtitle": "Havas Media",
       "link": "https://havasmedianetwork.com/",
       "time": "2017 - 2018",
-      "description": "Analyzed the impact of media and marketing strategies across all channels for  national retail clients, driving key optimizations.",
+      "description": "I analyzed the impact of media and marketing strategies across all channels for  national retail clients, driving key optimizations.",
       "skills": ["Excel", "Google Tag Manager/Analytics"]
     }
   ]
