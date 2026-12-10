@@ -1,0 +1,39 @@
+{
+  "skills": [
+    {
+      "id": "languages",
+      "title": "Languages",
+      "content": ["Python", "TypeScript", "JavaScript", "SQL", "HTML/CSS"],
+      "text": ""
+    },
+    {
+      "id": "full-stack",
+      "title": "Full-Stack Engineering",
+      "content": [
+        "React",
+        "Next.js",
+        "FastAPI",
+        "Express",
+        "Django",
+        "Redux",
+        "TanStack",
+        "RadixUI",
+        "Bootstrap",
+        "Storybook"
+      ],
+      "text": ""
+    },
+    {
+      "id": "db-cloud",
+      "title": "Databases & Cloud",
+      "content": ["PostgreSQL", "MongoDB", "AWS", "Terraform", "Cloudflare"],
+      "text": ""
+    },
+    {
+      "id": "testing-cicd",
+      "title": "Testing & CI/CD",
+      "content": ["Playwright", "Jest", "Pytest", "GitHub Actions", "Vercel"],
+      "text": ""
+    }
+  ]
+}

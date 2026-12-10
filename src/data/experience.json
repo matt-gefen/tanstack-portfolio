@@ -6,7 +6,7 @@
       "subtitle": "AssemblyAI",
       "time": "2024 - 2026",
       "link": "https://assemblyai.com/",
-      "description": "At Assembly, I was a core member of the Product Experience team. I was responsible for building and maintaining our feature-rich user dashboard and product playground. Here, users can find all key information on their usage of AAI products and try them out in a safe and streamlined environment. On top of this, I was responsible for developing and implementing our accounts management service on both the front and back end.",
+      "description": "Core member of the Product Experience team. Responsible for building and maintaining a feature-rich user dashboard and product playground. Developed and implemented accounts management and billing APIs on both the front and back end.",
       "skills": [
         "TypeScript",
         "Next.js",
@@ -23,7 +23,7 @@
       "subtitle": "Roadtrip Nation",
       "time": "2022 - 2024",
       "link": "https://roadtripnation.com/",
-      "description": "In this role, I specialized in online learning platform development. I built interactive and accessible courses using React/Typescript. Other key aspects of the role have included building robust API infrastructure and an innovative vertical video playlist feature. Prior to leaving this role, I was leading a Next.js upgrade and Typescript migration for enhanced performance and code quality.",
+      "description": "Built interactive and accessible online learning courses using React/Typescript. Crafted robust API infrastructure, guided classroom experiences, and video playlist features.",
       "skills": [
         "JavaScript",
         "TypeScript",
@@ -39,7 +39,7 @@
       "subtitle": "Year Up",
       "time": "2020 - 2021",
       "link": "https://www.yearup.org/",
-      "description": "I standardized data structures and crafted conformed dimensional models using dbt, allowing teams to access and use data more effectively. On top of this, I built decision support tools and accessible dashboards for teams across the organization.",
+      "description": "Standardized data structures and crafted conformed dimensional models using dbt and SQL. Built and maintained decision support tools and accessible dashboards for cross-functional teams.",
       "skills": ["SQL", "dbt", "Snowflake", "Tableau"]
     },
     {
@@ -48,7 +48,7 @@
       "subtitle": "Year Up",
       "link": "https://www.yearup.org/",
       "time": "2018 - 2020",
-      "description": "As an analyst, I automated the reporting of key sales metrics for internal leadership and board members using SQL and Python. I also developed standardized analytics tools in Tableau, providing corporate engagement specialists with accessible, real-time insights into demand KPIs.",
+      "description": "Automated the reporting of key sales metrics for internal leadership and board members using SQL and Python. Developed standardized analytics tools in Tableau, for accessible, real-time insights into market demand.",
       "skills": ["SQL", "dbt", "Snowflake", "Tableau"]
     },
     {
@@ -57,7 +57,7 @@
       "subtitle": "Havas Media",
       "link": "https://havasmedianetwork.com/",
       "time": "2017 - 2018",
-      "description": "I analyzed the impact of media and marketing strategies across all channels for  national retail clients, driving key optimizations.",
+      "description": "Analyzed and reported on media and marketing strategy impact for national retail businesses.",
       "skills": ["Excel", "Google Tag Manager/Analytics"]
     }
   ]

@@ -11,8 +11,8 @@ export default function Section({
   id: string
   header: string
   subheading?: string
-  link: string
-  linkText: string
+  link?: string
+  linkText?: string
   children: React.ReactNode
 }) {
   return (
@@ -20,7 +20,7 @@ export default function Section({
       <div className="flex flex-col gap-2 mb-4">
         <div className="flex flex-row justify-between">
           <h2 className="text-lg">{header}</h2>
-          <Link to={link}>{linkText}</Link>
+          {link && linkText && <Link to={link}>{linkText}</Link>}
         </div>
         {subheading ?? <p>{subheading}</p>}
       </div>

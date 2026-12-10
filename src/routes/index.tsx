@@ -1,8 +1,10 @@
+import { FeatureGrid } from '#/components/blocks/custom-feature-grid'
+import SmallOfferings from '#/components/blocks/small-offerings'
 import Section from '#/components/Section'
 import { CopyButton } from '#/components/ui/copy-button'
 import { Stagger, StaggerChild } from '#/components/ui/stagger'
 import TextEffectBlurFadeIn from '#/components/ui/text-blur-fade-in'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, Link } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/')({
   component: App,
@@ -26,6 +28,7 @@ function App() {
           </StaggerChild>
           <div className="flex mt-5 sm:mt-6 sm:col-span-8">
             <StaggerChild y={22}>
+              <Link to={'/contact'}>Work with me</Link>
               <CopyButton
                 value="hello@mattgefen.com"
                 copiedLabel="Copied to clipboard"
@@ -37,36 +40,19 @@ function App() {
           </div>
         </div>
         <div className="mt-10">
+          {/* how I build software / my approach */}
           <StaggerChild y={22}>
-            <Section
-              id={'about'}
-              header={'About Me'}
-              link="/about"
-              linkText="My Experience"
-            >
-              <div className="flex flex-col gap-2">
-                <p>
-                  My goal as an engineer is to create products that empower
-                  users. I have a strong foundation in building accessible yet
-                  complex web applications using TypeScript and React on the
-                  frontend and Python with FastAPI on the backend.
-                </p>
-                <p>
-                  When I'm not coding, I'm likely outside with my wife Olivia
-                  and our dog Basil, playing a tabletop game, or reading a book.
-                </p>
-              </div>
-            </Section>
+            <FeatureGrid />
           </StaggerChild>
           <StaggerChild y={22}>
             <Section
               id={'projects'}
-              header={"What I've Built"}
+              header={'Services'}
               link="/projects"
-              linkText="More Projects"
-              subheading="Projects I have worked on"
+              linkText="Learn More"
+              subheading="What I offer"
             >
-              Content
+              <SmallOfferings />
             </Section>
           </StaggerChild>
           <StaggerChild y={22}>
